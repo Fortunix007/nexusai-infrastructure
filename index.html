@@ -1906,97 +1906,61 @@ invalid submission: shows lcf-general-error message
       <a href="tel:+443301901446" aria-label="Call Nova AI Receptionist" class="fcta-number" style="text-decoration:none;cursor:pointer;">📞 <span>+44 (330) 190 1446</span> — Live AI Receptionist</a>
 
       <!-- Lead capture form -->
-      <div class="lcf-wrapper reveal">
-        <div class="lcf-header">
-          <div class="lcf-title">Request Deployment Consultation</div>
-          <div class="lcf-sub">Complete the form and a member of the NexusAI team will be in touch within 2 hours.</div>
-        </div>
-        <form id="deploymentForm" class="lcf-form" method="post" action="javascript:void(0);" novalidate>
-          <!-- TODO: Connect to CRM (HubSpot / GoHighLevel / Airtable) -->
-          <!-- TODO: Connect to Zapier webhook -->
-          <!-- TODO: Connect to email automation -->
-          <div class="lcf-row lcf-row-2">
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-name">Full Name <span class="lcf-req">*</span></label>
-              <input type="text" id="lcf-name" name="name" class="lcf-input" placeholder="James Mitchell" autocomplete="name" required>
-              <span class="lcf-error" id="err-name" style="display:none;font-family:var(--font-mono);font-size:10px;color:rgba(220,80,80,0.9);letter-spacing:.05em;">Please enter your name</span>
-            </div>
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-business">Business Name <span class="lcf-req">*</span></label>
-              <input type="text" id="lcf-business" name="business" class="lcf-input" placeholder="Brightside Dental" autocomplete="organization" required>
-              <span class="lcf-error" id="err-business" style="display:none;font-family:var(--font-mono);font-size:10px;color:rgba(220,80,80,0.9);letter-spacing:.05em;">Please enter your business name</span>
-            </div>
-          </div>
-          <div class="lcf-row lcf-row-2">
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-email">Email Address <span class="lcf-req">*</span></label>
-              <input type="email" id="lcf-email" name="email" class="lcf-input" placeholder="james@yourpractice.co.uk" autocomplete="email" required>
-              <span class="lcf-error" id="err-email" style="display:none;font-family:var(--font-mono);font-size:10px;color:rgba(220,80,80,0.9);letter-spacing:.05em;">Please enter a valid email</span>
-            </div>
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-phone">Phone Number <span class="lcf-req">*</span></label>
-              <input type="tel" id="lcf-phone" name="phone" class="lcf-input" placeholder="+44 7700 900 000" autocomplete="tel" required>
-              <span class="lcf-error" id="err-phone" style="display:none;font-family:var(--font-mono);font-size:10px;color:rgba(220,80,80,0.9);letter-spacing:.05em;">Please enter your phone number</span>
-            </div>
-          </div>
-          <div class="lcf-row lcf-row-2">
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-industry">Industry <span class="lcf-req">*</span></label>
-              <select id="lcf-industry" name="industry" class="lcf-input lcf-select" required>
-                <option value="" disabled selected>Select your industry</option>
-                <option value="dental">Private Dental</option>
-                <option value="cosmetic">Cosmetic Clinic</option>
-                <option value="physio">Physiotherapy</option>
-                <option value="healthcare">Private Healthcare</option>
-                <option value="legal">Law Firm</option>
-                <option value="estate">Estate Agency</option>
-                <option value="finance">Financial Services</option>
-                <option value="logistics">Logistics</option>
-                <option value="salon">Salon &amp; Beauty</option>
-                <option value="other">Other</option>
-              </select>
-              <span class="lcf-error" id="err-industry" style="display:none;font-family:var(--font-mono);font-size:10px;color:rgba(220,80,80,0.9);letter-spacing:.05em;">Please select your industry</span>
-            </div>
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-size">Monthly Call Volume</label>
-              <select id="lcf-size" name="call_volume" class="lcf-input lcf-select">
-                <option value="" disabled selected>Approximate calls per month</option>
-                <option value="under-200">Under 200</option>
-                <option value="200-500">200 – 500</option>
-                <option value="500-1000">500 – 1,000</option>
-                <option value="1000-plus">1,000+</option>
-                <option value="unsure">Not sure</option>
-              </select>
-            </div>
-          </div>
-          <div class="lcf-row">
-            <div class="lcf-field">
-              <label class="lcf-label" for="lcf-message">Additional Context <span class="lcf-opt">(optional)</span></label>
-              <textarea id="lcf-message" name="message" class="lcf-input lcf-textarea" placeholder="Describe your current setup, main operational challenge, or what you would like to automate." rows="3"></textarea>
-            </div>
-          </div>
-          <div id="lcf-general-error" style="display:none;background:rgba(220,60,60,0.07);border:1px solid rgba(220,60,60,0.25);border-radius:6px;padding:10px 14px;margin-bottom:12px;font-family:var(--font-mono);font-size:11px;color:rgba(220,80,80,0.95);letter-spacing:.04em;"></div>
-          <div class="lcf-footer">
-            <button type="submit" id="deploymentSubmit" class="lcf-submit" data-cta="form-submit" data-source="lead-form">
-              <span class="lcf-submit-text">Submit Deployment Request</span>
-              <span class="lcf-submit-loading" style="display:none;">
-                <span class="lcf-spinner"></span> Processing...
-              </span>
-            </button>
-            <p class="lcf-consent">By submitting, you agree to be contacted by NexusAI Infrastructure regarding AI deployment services. UK GDPR compliant. No spam.</p>
-          </div>
-        </form>
+      <!-- GHL FORM WRAPPER — premium dark enterprise styling -->
+      <div class="reveal" style="margin:48px auto 32px;max-width:680px;">
 
-        <!-- Success state -->
-        <div class="lcf-success" id="lcf-success" style="display:none;">
-          <div class="lcf-success-icon">✓</div>
-          <div class="lcf-success-title">Deployment request received.</div>
-          <div class="lcf-success-body">A member of the NexusAI team will review your request and be in touch within 2 hours. Please check your email for confirmation.</div>
-          <div class="lcf-success-steps">
-            <div class="lcf-success-step"><span class="lcf-ss-num">1</span>Team reviews your operational profile</div>
-            <div class="lcf-success-step"><span class="lcf-ss-num">2</span>Deployment consultation scheduled</div>
-            <div class="lcf-success-step"><span class="lcf-ss-num">3</span>Infrastructure roadmap delivered</div>
+        <!-- Premium header above the form -->
+        <div style="margin-bottom:24px;text-align:left;">
+          <div style="font-family:var(--font-mono);font-size:10px;color:var(--orange);letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px;display:flex;align-items:center;gap:10px;">
+            <span style="width:20px;height:1px;background:var(--orange);display:inline-block;opacity:.6;"></span>
+            Begin deployment
+            <span style="width:20px;height:1px;background:var(--orange);display:inline-block;opacity:.6;"></span>
           </div>
+          <h3 style="font-family:var(--font-head);font-size:22px;font-weight:700;letter-spacing:-.025em;color:var(--white);margin-bottom:8px;">Request Deployment Consultation</h3>
+          <p style="font-family:var(--font-body);font-size:13px;color:var(--muted);line-height:1.75;">Complete the form and a member of the NexusAI team will review your operational profile and respond within 2 hours.</p>
+        </div>
+
+        <!-- GHL iframe in a premium rounded container -->
+        <div style="
+          position:relative;
+          border-radius:14px;
+          overflow:hidden;
+          box-shadow:0 0 0 1px rgba(232,101,10,0.18), 0 24px 60px rgba(0,0,0,0.5);
+          background:#fff;
+        ">
+          <!-- Top copper accent line -->
+          <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(232,101,10,0.6),transparent);z-index:2;pointer-events:none;"></div>
+
+          <iframe
+            src="https://api.leadconnectorhq.com/widget/form/DWgj2lBzIPEZkiPdGU0M"
+            style="width:100%;min-height:580px;border:none;display:block;"
+            id="inline-DWgj2lBzIPEZkiPdGU0M"
+            data-layout='{"id":"INLINE"}'
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="Form 0"
+            data-height="undefined"
+            data-layout-iframe-id="inline-DWgj2lBzIPEZkiPdGU0M"
+            data-form-id="DWgj2lBzIPEZkiPdGU0M"
+            title="NexusAI Infrastructure — Deployment Consultation Request"
+          ></iframe>
+        </div>
+
+        <!-- Trust strip below form -->
+        <div style="display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:18px;">
+          <span style="display:flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:9.5px;color:rgba(100,100,95,0.55);letter-spacing:.1em;text-transform:uppercase;">
+            <span style="width:5px;height:5px;background:#4ade80;border-radius:50%;box-shadow:0 0 5px rgba(74,222,128,0.4);display:inline-block;"></span>UK businesses only
+          </span>
+          <span style="display:flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:9.5px;color:rgba(100,100,95,0.55);letter-spacing:.1em;text-transform:uppercase;">
+            <span style="width:5px;height:5px;background:var(--orange);border-radius:50%;box-shadow:0 0 5px rgba(232,101,10,0.3);display:inline-block;"></span>Responds within 2 hours
+          </span>
+          <span style="display:flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:9.5px;color:rgba(100,100,95,0.55);letter-spacing:.1em;text-transform:uppercase;">
+            <span style="width:5px;height:5px;background:var(--teal);border-radius:50%;box-shadow:0 0 5px rgba(13,217,196,0.3);display:inline-block;"></span>No technical knowledge required
+          </span>
         </div>
 
       </div>
@@ -2294,12 +2258,8 @@ document.addEventListener('click',function(e){
 document.addEventListener("DOMContentLoaded", function () {
   var form = document.getElementById("deploymentForm");
   var submitBtn = document.getElementById("deploymentSubmit");
-
-  if (!form || !submitBtn) {
-    console.error("NexusAI: deploymentForm or deploymentSubmit not found");
-    return;
-  }
-  console.log("Deployment form handler attached");
+  // Form replaced with GoHighLevel embed — handler disabled
+  if (!form || !submitBtn) { return; }
 
   var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzCHRio6IampIqLs6eFgDJawTk2YH5PUo1JSdq-voBtUNw0EJm-zju1pgU8D3ao_AIE/exec";
   var SHEET_ID = "1QUpwu3zXoq2qo9tzyX_wTAeoVgQvJf40_gHGAbcx8_4";
@@ -2430,5 +2390,7 @@ window.addEventListener('load',function(){
 });
 </script>
 
+
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
 </html>
